@@ -74,6 +74,8 @@ Overall progression: **`L0 0.34571592` → `L2 0.38926187` → `L3 0.39430001`**
 
 ## Tools & Credits
 
+Contributor: Demetrio Belenky | Independent researcher | radiatus-generis | solver
+
 - **Orchestration:** Google Antigravity CLI (`agy`) multi-lane swarm (`c-engine`, `global-search`, `verifier-p37`)
 - **Model:** Gemini 4 Hydrogen (Medium)
 - **Scientific & Build Stack:** Python 3, NumPy, SciPy, GCC (`-O3 -shared -fPIC`)
